@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SnapX - Photography Contest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+  <div class="navbar-logo">
+    <h2>Snap<span style="color: rgb(38, 210, 232);">X</span></h2>
+    <p>Photography Contest</p>
+  </div>
+
+  <ul class="navbar-links">
+    <li><a href="#">HOME</a></li>
+    <li><a href="#">PHOTOS &amp; VIDEOS</a></li>
+    <li><a href="#">CATEGORIES</a></li>
+    <li><a href="#">USERS</a></li>
+  </ul>
+
+  <div class="navbar-sign">
+    <button class="sign-btn">Sign In / Up</button>
+  </div>
+
+  <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+  <label for="menu-toggle" class="hamburger">
+    <span></span><span></span><span></span>
+  </label>
+  <ul class="mobile-menu">
+    <li><a href="#">HOME</a></li>
+    <li><a href="#">PHOTOS &amp; VIDEOS</a></li>
+    <li><a href="#">CATEGORIES</a></li>
+    <li><a href="#">USERS</a></li>
+    <li><a href="#" style="color: rgb(38, 210, 232);">Sign In / Up</a></li>
+  </ul>
+</nav>
+
+<div class="hero-wrap">
+
+  <div class="hero-top">
+    <div class="container">
+      <h1>Enter a world of <span>Photos</span> &amp; Amazing<br/><span>Awards</span></h1>
+      <p style="color: whitesmoke;">SnapX Photography is a professional website template with 5 different HTML pages for maximum customizations. It is free for commercial usage. This Bootstrap v5.1.3 CSS layout is provided by TemplateMo Free CSS Templates.</p>
+      <div class="d-flex align-items-center justify-content-center gap-4 flex-wrap">
+        <a href="#" class="btn-hero-explore">Explore SnapX Contest</a>
+        <a href="https://youtu.be/F6sjRs5nUCo?si=ni3xZGTWWx_A7gMQ" class="btn-watch"><i class="fas fa-play-circle"></i> Watch Our Video Now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-area">
+    <div class="container">
+      <div class="slider-inner">
+        <div class="sl-btn"><i class="fas fa-chevron-left"></i></div>
+        <div class="sl-cards">
+          <div class="sl-card">
+            <img src="waiting-01.jpg" alt="Mountains"/>
+          </div>
+          <div class="sl-card sl-card-center">
+            <img src="waiting-03.jpg" alt="Walk in Nature"/>
+            <div class="sl-info">
+              <div class="sl-title">Walk In The Nature
+                <span style="color:#f5a623;font-size:0.72rem"> ★★★★</span><span style="color:#ccc;font-size:0.72rem">★</span>
+                <span style="color:#999;font-size:0.7rem"> (4.5)</span>
+              </div>
+              <div class="sl-meta">Contest Winner: <strong>Thomas Eddy</strong></div>
+              <div class="sl-meta">Contest Author: <strong>Anthony Smith</strong></div>
+              <div class="sl-meta">Awards: <span class="sl-award">$6,400 + Canon EOS R1</span></div>
+            </div>
+          </div>
+          <div class="sl-card">
+            <img src="waiting-02.jpg" alt="Misty"/>
+          </div>
+        </div>
+        <div class="sl-btn"><i class="fas fa-chevron-right"></i></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<section class="categories-section">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-3">
+      <div>
+        <div class="sec-tag">OUR CATEGORIES</div>
+        <h2 class="sec-title">Check Out <span>Popular</span> Contest <span>Categories</span></h2>
+      </div>
+      <a href="#" class="btn-disc">Discover All Categories</a>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="cat-card">
+          <div class="cat-head">
+            <div class="cat-ic"><i class="far fa-image"></i></div>
+            <div>
+              <div class="cat-nm">Nature Pic Contest</div>
+              <div class="cat-ct"><strong style="color: rgb(39, 199, 232);">126</strong> Available Contests</div>
+            </div>
+          </div>
+          <div class="cat-img"><img src="popular-01.png" alt="Nature"/></div>
+          <a href="#" class="btn-browse">Browse Nature Pic Contests</a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="cat-card">
+          <div class="cat-head">
+            <div class="cat-ic"><i class="fas fa-person-hiking"></i></div>
+            <div>
+              <div class="cat-nm">Random Pic Contest</div>
+              <div class="cat-ct"><strong style="color: rgb(39, 199, 232);">116</strong> Available Contests</div>
+            </div>
+          </div>
+          <div class="cat-img"><img src="popular-02.png" alt="Random"/></div>
+          <a href="#" class="btn-browse">Browse Random Pic Contests</a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="cat-card">
+          <div class="cat-head">
+            <div class="cat-ic"><i class="fas fa-user"></i></div>
+            <div>
+              <div class="cat-nm">Portrait Pic Contest</div>
+              <div class="cat-ct"><strong style="color: rgb(39, 199, 232);">164</strong> Available Contests</div>
+            </div>
+          </div>
+          <div class="cat-img"><img src="popular-03.png" alt="Portrait"/></div>
+          <a href="#" class="btn-browse">Browse Portrait Pic Contests</a>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="cat-card">
+          <div class="cat-head">
+            <div class="cat-ic"><i class="fas fa-camera"></i></div>
+            <div>
+              <div class="cat-nm">Space Pic Contest</div>
+              <div class="cat-ct"><strong style="color: rgb(39, 199, 232);">135</strong> Available Contests</div>
+            </div>
+          </div>
+          <div class="cat-img"><img src="popular-04.png" alt="Space"/></div>
+          <a href="#" class="btn-browse">Browse Space Pic Contests</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="winners-section">
+  <div class="container">
+    <div class="sec-tag">CLOSED PHOTOGRAPHY CONTESTS</div>
+    <h2 class="sec-title"><span>Previous Contests</span> With Handpicked <span>Winners</span></h2>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="win-card">
+          <div class="win-img"><img src="closed-01.jpg" alt="Winner 1"/></div>
+          <div class="win-meta">
+            <div>
+              <div class="win-num">96 Participants</div>
+              <div class="win-lbl">Number Of Artists</div>
+            </div>
+            <div class="text-end">
+              <div class="win-num">410 Pictures</div>
+              <div class="win-lbl">Submitted Pics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="win-card">
+          <div class="win-img"><img src="closed-02.jpg" alt="Winner 2"/></div>
+          <div class="win-meta">
+            <div>
+              <div class="win-num">74 Participants</div>
+              <div class="win-lbl">Number Of Artists</div>
+            </div>
+            <div class="text-end">
+              <div class="win-num">284 Pictures</div>
+              <div class="win-lbl">Submitted Pics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="win-card">
+          <div class="win-img"><img src="closed-03.jpg" alt="Winner 3"/></div>
+          <div class="win-meta">
+            <div>
+              <div class="win-num">88 Participants</div>
+              <div class="win-lbl">Number Of Artists</div>
+            </div>
+            <div class="text-end">
+              <div class="win-num">320 Pictures</div>
+              <div class="win-lbl">Submitted Pics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#" class="btn-open">Browse Open Contests</a>
+  </div>
+</section>
+
+
+<section class="pricing-section">
+  <div class="container">
+    <div class="sec-tag">OUR PRICING</div>
+    <h2 class="pricing-head">Photography <span>Contest Plans</span> And Price <span>Awards</span></h2>
+    <div class="row g-4 justify-content-center">
+
+     
+      <div class="col-lg-4 col-md-6">
+        <div class="plan-card">
+          <div class="plan-illus"><img src="pricing-01.jpg" alt="Basic Plan"></div>
+          <br><br>
+          <div class="plan-nm" style="text-align: center;">Basic Plan</div>
+          <ul class="plan-feats">
+            <li>Lorem Ipsum Dolores Sorte</li>
+            <li>Songe Lorem Ipsum Dol</li>
+            <li>Matrice Venga Hepluis</li>
+            <li style="text-decoration: line-through; color: black;">Denim Sriracha Kogi</li>
+            <li style="text-decoration: line-through; color: black;">Digital Photography Awards</li>
+          </ul>
+          <div class="plan-price">$25 USD</div>
+          <button class="btn-choose">Choose This Plan</button>
+        </div>
+      </div>
+
+         <div class="col-lg-4 col-md-6">
+        <div class="plan-card">
+          <div class="plan-illus"><img src="pricing-02.jpg" alt="Standard Plan"></div>
+          <br><br>
+          <div class="plan-nm" style="text-align: center;">Standard Plan</div>
+          <ul class="plan-feats">
+            <li>Lorem Ipsum Dolores Sorte</li>
+            <li>Songe Lorem Ipsum Dol</li>
+            <li>Matrice Venga Hepluis</li>
+            <li style=>Denim Sriracha Kogi</li>
+            <li style="text-decoration: line-through; color: black;">Digital Photography Awards</li>
+          </ul>
+          <div class="plan-price">$45 USD</div>
+          <button class="btn-choose">Choose This Plan</button>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="plan-card">
+          <div class="plan-illus"><img src="pricing-03.jpg" alt="Advanced Plan"></div>
+          <br><br>
+          <div class="plan-nm" style="text-align: center;">Advanced Plan</div>
+          <ul class="plan-feats">
+            <li>Lorem Ipsum Dolores Sorte</li>
+            <li>Songe Lorem Ipsum Dol</li>
+            <li>Matrice Venga Hepluis</li>
+            <li>Denim Sriracha Kogi</li>
+            <li>Digital Photography Awards</li>
+          </ul>
+          <div class="plan-price">$85 USD</div>
+          <button class="btn-choose">Choose This Plan</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <p>Copyright &copy; 2022 <a href="#">SnapX</a> Photo Contest Co., Ltd. All rights reserved. Design: <a href="#">TemplateMo</a></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
